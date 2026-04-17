@@ -39,7 +39,7 @@ Siga os passos abaixo para rodar o projeto em sua máquina local:
 ### Passo a Passo
 1.  **Clonar o repositório:**
     ```bash
-    git clone https://github.com/seu-usuario/aplicativo-fapet.git
+    git clone https://github.com/IsaiasSorriso/FaPet
     ```
 2.  **Abrir o projeto:**
     *   Abra o Android Studio.
