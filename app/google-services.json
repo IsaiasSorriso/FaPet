@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "213974568481",
+    "project_id": "fapet-1336c",
+    "storage_bucket": "fapet-1336c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213974568481:android:496eebccd24408f42c9d60",
+        "android_client_info": {
+          "package_name": "com.example.aplicativofapet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzQYq42ESRRbAPaRje3jTdTXuboRPXU1k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213974568481:android:78f4cecb50c1f4cf2c9d60",
+        "android_client_info": {
+          "package_name": "com.example.projectp1fatec"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzQYq42ESRRbAPaRje3jTdTXuboRPXU1k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
